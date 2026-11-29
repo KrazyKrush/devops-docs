@@ -9,4 +9,4 @@
 3. После слияния в `main` MkDocs собирает статический сайт.
 4. GitHub Pages публикует артефакт сборки.
 
-[Битая ссылка](missing.md)
+Адрес будущего сайта: `https://KrazyKrush.github.io/devops-docs/`.
