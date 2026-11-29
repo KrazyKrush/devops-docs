@@ -9,8 +9,3 @@ def format_status(version: str, deployed: bool) -> str:
 
 if __name__ == "__main__":
     print(format_status("1.0", deployed=True))
-
-def format_status(version: str, deployed: bool) -> str:
-    """Возвращает человекочитаемое состояние публикации."""
-    state = "deployed" if deployed else "draft"
-    return f"{version}: {state}"
